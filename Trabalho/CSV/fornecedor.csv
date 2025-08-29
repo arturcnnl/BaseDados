@@ -1,0 +1,11 @@
+id, nome, rua, localidade, codig_pst, cidade, contacto, email
+1, Joao Freitas, Rua das Flores, Odivelas,4576-635, Lisboa,923456789, joaosilva@gmail.com
+2, Maria Santos, Avenida Central, Porto,5432-109, Porto,912345678, mariasantos@hotmail.com
+3, Pedro Almeida, Rua dos Pinheiros, Braga,1234-567, Braga,934567890, pedroalmeida@gmail.com
+4, Ana Silva, Praca da Liberdade, Lisboa,9876-543, Lisboa,921234567, anasilva@gmail.com
+5, Jose Oliveira, Rua das Oliveiras, Faro,6543-210, Faro,923456789, joseoliveira@gmail.com
+6, Carolina Sousa, Avenida dos Lirios, Coimbra,2109-543, Coimbra,919876543, carolinasousa@hotmail.com
+7, Manuel Santos, Rua do Comercio, Guimaraes,7654-321, Guimaraes,912345678, manuelsantos@gmail.com
+8, Ines Fernandes, Avenida da Republica, Lisboa,1234-567, Lisboa,934567890, inesfernandes@hotmail.com
+9, Francisco Costa, Rua dos Cravos, Setubal,5432-109, Setubal,921234567, franciscocosta@gmail.com
+10, Rita Pereira, Praca do Rossio, Lisboa,9876-543, Lisboa,923456789, ritapereira@gmail.com

@@ -1,0 +1,11 @@
+refernc, nome, categoria, stock, preco, tamanho, cor
+1, Camisa, Roupa, 20, 15.99, M, Azul
+2, Calca, Roupa, 15, 29.99, S, Preto
+3, Sapato, Calcado, 10, 49.99, 39, Castanho
+4, Vestido, Roupa, 8, 39.99, S, Vermelho
+5, Casaco, Roupa, 5, 59.99, M, Cinza
+6, Camisa, Roupa, 12, 9.99, M, Branco
+7, Saia, Roupa, 18, 24.99, L, Rosa
+8, Tenis, Calcado, 6, 79.99, 42, Azul-marinho
+9, Blusa, Roupa, 22, 12.99, S, Amarelo
+10, Casaco, Roupa, 7, 69.99, M, Verde

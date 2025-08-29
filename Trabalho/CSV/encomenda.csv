@@ -1,0 +1,11 @@
+id, preco_ttl, mtd_pgmt, rating, rua, localidade, codig_pst, cidade, data_realiz, data_entrg, estado, Cliente_id, Funcionario_id
+1,100.50,Cartao de credito,4,Rua A,Localidade A,1234-695,Cidade A,2022-01-01,2000-01-01,4,1,1
+2,75.20,Dinheiro,3,Rua B,Localidade B,2345-656,Cidade B,2022-02-10,2022-02-15,4,2,2
+3,150.00,Cartao de debito,,Rua C,Localidade C,3456-217,Cidade C,2022-03-20,2000-01-01,2,3,3
+4,50.80,Transferencia bancaria,,Rua D,Localidade D,4567-798,Cidade D,2022-04-15,2000-01-01,1,2,4
+5,80.00,Cartao de credito,3,Rua E,Localidade E,5678-379,Cidade E,2022-05-05,2022-05-10,4,1,5
+6,120.75,Dinheiro,,Rua F,Localidade F,6789-620,Cidade F,2022-06-12,2000-01-01,3,3,1
+7,95.60,Transferencia bancaria,4,Rua G,Localidade G,7890-641,Cidade G,2022-07-25,2022-07-30,4,2,2
+8,65.30,Cartao de debito,4,Rua H,Localidade H,8901-562,Cidade H,2022-08-08,2022-08-12,4,3,3
+9,105.90,Dinheiro,3,Rua I,Localidade I,9012-513,Cidade I,2022-09-17,2022-09-22,4,1,4
+10,70.40,Cartao de credito,4,Rua J,Localidade J,0123-544,Cidade J,2022-10-30,2022-11-04,4,2,5

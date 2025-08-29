@@ -1,0 +1,11 @@
+id, nome, NIF, rua, localidade, codig_pst, cidade, contacto, email
+1,Joao Silva,454678357,Rua A,Localidade A,1234-235,Cidade A,912345678,joao@example.com
+2,Maria Souza,467655421,Rua B,Localidade B,5432-358,Cidade B,987654217,maria@example.com
+3,Pedro Santos,843759123,Rua C,Localidade C,6789-150,Cidade C,945678123,pedro@example.com
+4,Ana Ferreira,135134456,Rua D,Localidade D,0987-456,Cidade D,978913456,ana@example.com
+5,Carlos Oliveira,643604987,Rua E,Localidade E,5678-879,Cidade E,932654987,carlos@example.com
+6,Sofia Rodrigues,356974321,Rua F,Localidade F,9876-415,Cidade F,965987321,sofia@example.com
+7,Jose Santos,836567481,Rua G,Localidade G,4567-978,Cidade G,923456891,jose@example.com
+8,Ana Silva,183891424,Rua H,Localidade H,8765-544,Cidade H,956789134,ana.silva@example.com
+9,Manuel Pereira,201242567,Rua I,Localidade I,7654-213,Cidade I,981234567,manuel@example.com
+10,Marta Almeida,284689312,Rua J,Localidade J,2345-946,Cidade J,935678912,marta@example.com

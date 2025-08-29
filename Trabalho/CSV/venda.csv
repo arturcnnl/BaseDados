@@ -1,0 +1,11 @@
+nr_vend, preco_ttl, mtd_pgmt, rating, data_venda, Cliente_id, Funcionario_id
+1,94.97,Cartao de credito,5,2023-03-01,1,3
+2,49.99,PayPal,4,2023-03-02,2,4
+3,149.99,Transferencia bancaria,5,2023-03-03,3,1
+4,79.99,Dinheiro,4,2023-03-04,4,2
+5,199.99,Cartao de credito,5,2023-03-05,1,3
+6,59.99,PayPal,4,2023-03-06,2,4
+7,129.99,Transferencia bancaria,5,2023-03-07,3,1
+8,89.99,Dinheiro,4,2023-03-08,4,2
+9,299.99,Cartao de credito,5,2023-03-09,1,3
+10,69.99,PayPal,4,2023-03-10,2,4
